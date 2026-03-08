@@ -1,0 +1,10 @@
+cloud:
+  aws:
+    region: ap-south-1
+    credentials:
+      access-key: access-key
+      secret-key: secret-key
+
+aws:
+  bucket:
+    name: bucket-name

@@ -1,0 +1,6 @@
+spring:
+  application:
+    name: aws-s3-demo
+
+server:
+  port: 8081
